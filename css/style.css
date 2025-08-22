@@ -1,0 +1,164 @@
+*{
+    box-sizing: border-box;
+}
+header{
+    background-color: #1C1E53;
+}
+
+ .text{
+    /* color: white; */
+    width: 470px;   
+    padding: 40px 70px;
+    margin: 25px 0;
+
+}
+
+.text h2{
+    font-size: 42px;
+    font-weight: 600;
+    letter-spacing: 0.5%
+}
+.text p{
+    font-size: 18px;
+    line-height: 1.6;
+    max-width:90%;
+
+}
+.background{
+    display: inline-block;
+    width: 58%;
+    background-image: url(../images/woman-writing-on-paper-3228878.png);
+    background-size: cover;
+    opacity:0.3;
+    height: 600px;
+    vertical-align: top;
+}
+section{
+    margin: 80px 20px;
+}
+.title{
+    margin-top:  10px; 
+    margin-bottom: 60px;
+    font-size: 38px;
+    font-weight: 600;
+}
+.t{
+    text-align: end;
+    opacity: 0.6;
+    
+}
+.ops{
+    opacity: 0.6;
+}
+.center{
+    padding-left: 50px;
+    color: white;
+}
+a{
+    color: white;
+}
+input{
+    color: white;
+    margin-top: 30px;
+    background-color: rgba(255, 255, 255, 0.074);
+    border: 1.5px solid rgba(255, 255, 255, 0.122);
+    width: 432px;
+    height: 64px;
+    border-radius: 5px;
+}
+img{
+    width: 90%;
+}
+.d-inline-block{
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+}
+.card{
+    display: inline-block;
+    width: 33%;
+    padding-right: 30px;
+    vertical-align: top;
+    
+}
+.h{
+    margin-top: 50px;
+    font-size: 28px;
+    font-weight: 600;
+}
+.btn{
+    border-radius: 5px;
+    margin-top: 30px;
+    background-color:#FCD980 ;
+    padding: 10px 40px;
+    color: #282938;
+    text-align: center;
+    width: 432px;
+    height: 64px;
+    font-weight: 700;
+    font-size: 18px;
+}
+.head1{
+    display: inline-block;
+    width: 40%;
+    background-color: #1C1E53;
+    height: 600px;
+   
+}
+form{
+    text-align: center;
+    
+}
+.info{
+    background-color: rgba(252, 217, 128, 1);
+    width: 420px;
+    margin-left: 50px;
+    height: 88px;
+    padding-left: 20px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-size: 18px;
+    font-weight: 500;
+}
+.h5{
+    margin-bottom: 0%;
+}
+.op{
+    opacity: 0.7;
+    padding-bottom: 5px;
+}
+footer{
+    background-color: #1C1E53;
+
+}
+li{
+    list-style: none;
+}
+.foot{
+    display: inline-block;
+    width: 30%;
+    vertical-align: top;
+    padding-top: 25px;
+    color: white;
+}
+.m{
+    padding-left: 40px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.d{
+    display: inline-block;
+    padding-right: 30px;
+    text-align: end;
+}
+li{
+    padding-bottom: 5px;
+}
+.wh{
+    color: white;
+    padding: 40px;
+}
+.fo{
+    background-color: rgba(255, 255, 255, 1);
+    padding-left: 40px;
+}
